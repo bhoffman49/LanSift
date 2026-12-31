@@ -1,0 +1,24 @@
+LanSift - freeware licence
+Copyright (C) 2026 Level103 Communications. All rights reserved.
+
+LanSift is freeware. You may:
+
+  - use it for free, at home or at work, on as many computers as you like;
+  - give unchanged copies of it to other people, as long as you don't charge
+    for it and you include this file.
+
+You may not:
+
+  - sell it, or bundle it with something you sell;
+  - give changed copies of it to other people;
+  - pass it off as your own or remove the copyright notices.
+
+The source code is not published and is not part of this licence.
+
+Only use it on your own network, or where you have permission.
+
+No warranty. LanSift is provided "as is", without any warranty. It is built
+to ask gently, but some devices don't take even that well, and its verdicts
+can be wrong. Level103 is not liable for any loss or damage from using it.
+
+https://www.level103.com
